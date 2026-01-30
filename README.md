@@ -15,12 +15,5 @@ An intelligent voice assistant that handles appointment scheduling through natur
 - **AI/LLM**: OpenAI GPT-4o-mini
 - **Database**: Supabase (PostgreSQL)
 - **Backend**: Python with livekit-agents SDK
-```
 
-## My Recommendation:
-
-**Name**: `ai-voice-appointment-booking` or `livekit-voice-booking-agent`
-
-**Description**: 
-```
 AI-powered voice agent for natural language appointment booking | LiveKit + OpenAI + Supabase | Real-time speech, intelligent scheduling, persistent data
